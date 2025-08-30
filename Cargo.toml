@@ -1,3 +1,4 @@
+# It is not intended for manual editing.
 [workspace]
 members = ["redis", "redis-test", "valkey", "afl/parser"]
 resolver = "2"
